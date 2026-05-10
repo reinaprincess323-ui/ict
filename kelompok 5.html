@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio ICT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7e1d7;
+    overflow-x:hidden;
+    color:#5d4a41;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    padding:18px;
+    z-index:9999;
+    text-align:center;
+    border-bottom:1px solid #f1cfc0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#a67c6b;
+    margin:0 20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#5d4a41;
+}
+
+/* LOGO */
+.nav-logo{
+    position:absolute;
+    left:20px;
+    top:50%;
+    transform:translateY(-50%);
+    display:flex;
+    align-items:center;
+    gap:15px; /* diperbesar */
+}
+
+.nav-logo img{
+    height:70px; /* sebelumnya 50px */
+    border-radius:50%;
+}
+
+.nav-logo h2{
+    font-size:1.5rem; /* sebelumnya 1rem */
+    color:#5d4a41;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    padding:15px 30px;
+    z-index:9999;
+    border-bottom:1px solid #f1cfc0;
+
+    display:flex;
+    align-items:center;
+}
+
+/* LOGO */
+.nav-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    position:absolute;
+    left:20px;
+}
+
+.nav-logo img{
+    height:55px;
+    border-radius:50%;
+}
+
+.nav-logo h2{
+    font-size:1.2rem;
+    color:#5d4a41;
+}
+
+
+/* MENU TENGAH */
+.nav-menu{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#a67c6b;
+    font-weight:bold;
+    font-size:1rem;
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+    color:#5d4a41;
+}
+
+/* MENU */
+.nav-menu{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-left:auto;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#a67c6b;
+    font-weight:bold;
+    font-size:1rem;
+    transition:.3s;
+    white-space:nowrap;
+}
+
+.nav-menu a:hover{
+    color:#5d4a41;
+}
+
+/* BANNER */
+.banner{
+    margin-top:0;
+    height:600px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url('laaangit.jpg') center/cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    animation:zoomInOut 8s ease-in-out infinite;
+}
+
+.banner h1{
+    color:#ffffff;
+    text-shadow:0 5px 15px rgba(0,0,0,.5);
+    font-size:4rem;
+}
+
+@keyframes zoomInOut{
+    0%{background-size:100%;}
+    50%{background-size:110%;}
+    100%{background-size:100%;}
+}
+
+/* SECTION */
+section{
+    padding:120px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.papan{
+    background:white;
+    border-radius:35px;
+    padding:50px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* HOME */
+.intro-flex{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.intro-img{
+    width:280px;
+    height:360px;
+    object-fit:cover;
+    border-radius:25px;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+    font-family:'Montserrat';
+}
+
+/* PROJECT GRID */
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.project-card{
+    background:#fff;
+    border:1px solid #f1d6ca;
+    border-radius:20px;
+    padding:15px;
+    transition:.3s;
+    overflow:hidden;
+    position:relative;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(166,124,107,.3);
+}
+
+.project-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.4),transparent);
+    transition:.5s;
+}
+
+.project-card:hover::before{
+    left:100%;
+}
+
+.project-card img,
+.project-card video{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+.project-card p{
+    text-align:center;
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+/* BUTTON */
+.btn-center{
+    text-align:center;
+    margin-top:30px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:12px;
+    background:#ff9eb5;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    position:relative;
+    overflow:hidden;
+}
+
+button:hover{
+    background:#ff7aa2;
+    transform:scale(1.05);
+}
+
+button::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,.3);
+    top:0;
+    left:-100%;
+    transition:.4s;
+}
+
+button:hover::after{
+    left:100%;
+}
+
+/* LINK */
+.project-link{
+    display:block;
+    width:100%;
+    margin-top:15px;
+    text-align:center;
+    text-decoration:none;
+    color:#ff7aa2;
+    font-weight:bold;
+}
+
+/* POPUP DESKRIPSI */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    backdrop-filter:blur(6px);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+    opacity:0;
+    transition:.3s;
+}
+
+.popup.show{
+    opacity:1;
+}
+
+.popup-box{
+    background:white;
+    width:700px;
+    max-width:90%;
+    border-radius:25px;
+    padding:40px;
+    position:relative;
+
+    transform:translateY(40px) scale(.95);
+    opacity:0;
+    animation:popupFade .4s ease forwards;
+}
+
+@keyframes popupFade{
+    to{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+}
+
+.popup-box h3{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.popup-box p{
+    line-height:1.8;
+    max-height:300px;
+    overflow-y:auto;
+    padding-right:10px;
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* POPUP GAMBAR */
+.media-popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.85);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:999999;
+}
+
+.media-popup img,
+.media-popup video{
+    max-width:85%;
+    max-height:85vh;
+    border-radius:20px;
+}
+
+.close-media{
+    position:absolute;
+    top:20px;
+    right:35px;
+    color:white;
+    font-size:50px;
+    cursor:pointer;
+}
+
+/* HUJAN MOBIL */
+.car-rain{
+    position:fixed;
+    top:-50px;
+    z-index:-1;
+    font-size:1.5rem;
+    animation:fall linear forwards;
+    opacity:.5;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+/* MOBIL JALAN */
+.car-road{
+    position:fixed;
+    bottom:10px;
+    left:-100px;
+    font-size:2rem;
+    animation:drive 8s linear infinite;
+    z-index:1000;
+}
+
+@keyframes drive{
+    0%{left:-100px;}
+    100%{left:110%;}
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+
+    .intro-flex{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .banner h1{
+        font-size:2.5rem;
+    }
+
+    nav a{
+        margin:0 8px;
+        font-size:.8rem;
+    }
+
+    .nav-logo{
+        display:none;
+    }
+
+}
+
+/* PAPAN PUTIH CLOSING */
+.papan-putih{
+    background:white;
+    border-radius:35px;
+    padding:50px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+    <div class="nav-logo">
+        <img src="smp.png">
+        <h2>SMP ABBS Surakarta</h2>
+    </div>
+
+    <div class="nav-menu">
+        &nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;
+        <a href="#home">HOME 🏠</a>
+        <a href="#lvl7">LEVEL 7 🎮</a>
+        <a href="#lvl8">LEVEL 8 🚗</a>
+        <a href="#lvl9">LEVEL 9 🌐</a>
+        <a href="#closing">MESSAGE 💌</a>
+    </div>
+
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+
+<h1>FINAL PROJECT 🚗</h1>
+
+</div>
+
+<audio id="clickSound">
+<source src="click.mp3" type="audio/mpeg">
+</audio>
+<!-- HOME -->
+<section id="home">
+
+<div class="container">
+
+<div class="papan">
+
+<div style="
+    display:flex;
+    align-items:flex-start;
+    gap:40px;
+    flex-wrap:wrap;
+">
+
+    <!-- FOTO -->
+    <img src="foto.jpg" class="intro-img">
+
+    <!-- ISI KANAN -->
+    <div style="flex:1; min-width:300px;">
+
+        <h1 style="
+            font-family:Montserrat;
+            font-size:2.8rem;
+            margin-bottom:25px;
+        ">
+            Viper Pink 🐍💗
+        </h1>
+
+        <!-- NAMA KELOMPOK -->
+        <div style="
+            background:#fff4ef;
+            padding:20px;
+            border-radius:20px;
+            border:2px solid #f1d6ca;
+            margin-bottom:25px;
+            width:100%;
+        ">
+
+            <h3 style="
+                color:#a67c6b;
+                margin-bottom:15px;
+            ">
+                Nama Kelompok 💗
+            </h3>
+
+            <ul style="
+                color:#7a665c;
+                line-height:2;
+                padding-left:20px;
+            ">
+                <li>Asha Reina Ghaisani — Level 8 🚗</li>
+                <li>Nayara Farraisha Silmi — Level 7 🎮</li>
+                <li>Fairuz Nawwar Fauziyah — Level 9 🌐</li>
+            </ul>
+
+        </div>
+
+        <!-- DESKRIPSI -->
+        <p style="
+            line-height:1.8;
+            max-width:800px;
+        ">
+            Website portofolio ini merupakan hasil kolaborasi kelompok kami dari level 7 sampai level 9. Project ini menggabungkan game development, teknologi mobil RC, dan website interaktif menggunakan HTML, CSS, dan JavaScript.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- LEVEL 7 -->
+<section id="lvl7">
+
+<div class="container">
+
+<div class="papan">
+
+<h2 class="title">Project Level 7</h2>
+
+<div class="project-grid">
+
+<div class="project-card">
+<img src="cons.jpg">
+<p>Project 1</p>
+</div>
+
+<div class="project-card">
+<video controls>
+<source src="constr.mp4" type="video/mp4">
+</video>
+<p>Gameplay</p>
+</div>
+</div>
+
+<a class="project-link" href="https://visionary-bubblegum-80dbf8.netlify.app/" target="_blank">
+OPEN PROJECT
+</a>
+
+
+            <div class="btn-center">
+                <div class="btn-center">
+                    <button onclick='openPopup("Starlight Labyrinth🔮🌀", ` DESKRIPSI GAME:
+
+                            • Maze game adalah permainan di mana pemain harus mencari jalan keluar dari labirin dengan menghindari rintangan.
+                              Game ini dibuat menggunakan Construct 3 yang berbasis visual (drag & drop), jadi tidak perlu banyak coding.
+
+                        ────────── FITUR ──────────
+
+                            • Rintangan → enemy jalan buntu
+                            • Start & Finish point →  mulai dan tujuan
+
+                        ────────── TEKNOLOGI YANG DIPAKAI ──────────
+                            • Construct 3
+                            • Event sheet
+ 
+                         ────────── MENANG JIKA🏆 ──────────
+                            • Mendapatkan koin
+                            • Mencapai garis finish
+
+                         ────────── KELAH JIKA 💀 ──────────
+                            • Terkena Enemy
+
+                        ────────── CARA BERMAIN ──────────
+
+                            • Gunakan keyboard (arrow) untuk menggerakkan karakter
+                            • Kumpulkan diamond
+                            • Hindari enemy.`)'>
+                            OPEN
+                    </button>
+                </div>
+            </div>
+
+</div>
+</div>
+</section>
+
+<!-- LEVEL 8 -->
+<section id="lvl8">
+
+<div class="container">
+
+<div class="papan">
+
+<h2 class="title">Project Level 8</h2>
+
+<div class="project-grid">
+
+<div class="project-card">
+<img src="mobil.jpeg">
+<p>Mobil RC</p>
+</div>
+
+<div class="project-card">
+<video controls>
+<source src="mobil.mp4" type="video/mp4">
+</video>
+<p>Video RC</p>
+</div>
+
+<div class="project-card">
+<img src="alatalat.jpg">
+<p>Komponen</p>
+</div>
+
+</div>
+
+<div class="btn-center">
+                <button onclick='openPopup("Mobil RC S200🍃", `• Mobil Rc??:
+                        Mobil RC (Remote Control) adalah mobil mini yang dapat dikendalikan dari jarak jauh menggunakan sistem elektronik dan listrik. 
+                        Pada proyek mobil RC berbasis mikrokontroler, komponen seperti dinamo, breadboard, kabel jumper, switch, ESP-32, dan motor driver bekerja bersama agar mobil dapat bergerak dan dikontrol.
+
+
+                            ────────── Komponen-Komponen Mobil Rc ──────────
+
+                            • Dinamo (Motor DC):
+                                Komponen yang mengubah energi listrik menjadi energi gerak untuk memutar roda mobil.
+
+                            • Breadboard:
+                                Papan percobaan elektronik tanpa solder yang digunakan untuk merangkai komponen sementara agar mudah diuji.
+
+                            • Kabel Jumpers:
+                               Kabel penghubung antar komponen elektronik pada breadboard atau mikrokontroler.
+
+                            • Switch:
+                              Saklar untuk menyambungkan atau memutus arus listrik sehingga alat bisa dinyalakan atau dimatikan.
+
+                            • ESP-32:
+                              Mikrokontroler pintar yang memiliki fitur Wi-Fi dan Bluetooth. ESP-32 berfungsi sebagai “otak” mobil RC untuk menerima perintah dan mengendalikan gerakan mobil.
+
+                            • Motor Driver:
+                              Modul pengendali motor yang membantu ESP-32 mengatur arah dan kecepatan putaran dinamo karena arus dari ESP-32 tidak cukup kuat langsung untuk motor.
+
+                            ────────── Cara Menjalankan ──────────
+
+                            •  Cara menjalankan mobil RC menggunakan remote dengan tombol maju, mundur, kanan, dan kiri adalah dengan menghubungkan remote ke ESP-32 melalui Bluetooth atau Wi-Fi. 
+                            Setelah tombol ditekan, ESP-32 akan mengirim perintah ke motor driver untuk mengatur arah putaran dinamo. Alur kerjanya:
+
+                            • Tekan tombol ↑ → mobil maju
+                            • Tekan tombol ↓ → mobil mundur
+                            • Tekan tombol → → mobil belok kanan
+                            • Tekan tombol ← → mobil belok kiri
+                            • Biasanya remote dapat berupa:aplikasi HP Bluetooth,`)'>
+                            OPEN
+                </button>
+            </div>
+
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- LEVEL 9 -->
+<section id="lvl9">
+
+<div class="container">
+
+<div class="papan">
+
+<h2 class="title">Project Level 9</h2>
+
+<div class="project-grid">
+
+<p>
+    <h1><p style="text-align:center;">Project 1</p></h1>
+</p>
+<div class="project-card">
+<img src="judul.png">
+<p>Website</p>
+</div>
+
+<div class="project-card">
+<video controls>
+<source src="streetfood.mp4" type="video/mp4">
+</video>
+<p>Preview</p>
+</div>
+
+<div class="project-card">
+<img src="codingan.png">
+<p>Coding</p>
+</div>
+
+</div>
+
+<a class="project-link" href="https://ephemeral-gumdrop-1a4288.netlify.app/" target="_blank">
+OPEN PROJECT
+</a>
+
+<div class="btn-center">
+                <div class="btn-center">
+                <button onclick='openPopup("Streetfood around the world🌏", `• Website Kuliner Interaktif:
+Website menampilkan berbagai makanan street food dari berbagai negara lengkap dengan gambar, nama makanan, dan deskripsi singkat.
+• Antarmuka Dinamis:
+Menggunakan fitur search bar untuk mencari nama makanan secara cepat dan tampilan card responsive yang tersusun rapi.
+• Visual Modern:
+Desain clean dengan gambar makanan berukuran besar, card hover effect, dan kombinasi warna yang menarik agar website terlihat modern.
+────────── Teknologi & Penjelasan Code ──────────
+• HTML & CSS Grid:
+Menyusun tata letak card makanan secara otomatis agar rapi dan responsif.
+• JavaScript (Search Filter):
+Digunakan untuk mencari dan memfilter makanan secara realtime tanpa reload halaman.
+• CSS Hover & Shadow:
+Membuat efek interaktif pada card makanan agar tampilan lebih hidup.
+────────── Tujuan Website ──────────
+• Website ini bertujuan untuk menampilkan daftar makanan street food dari berbagai negara dalam bentuk website interaktif.
+• Selain itu, website ini juga menunjukkan kemampuan dalam menggunakan HTML, CSS, dan JavaScript untuk membuat tampilan website modern dan responsif.`)'>
+OPEN
+</button>
+            </div>
+
+            <p>
+            <h1><p style="text-align:center;">Project 2</p></h1>
+            </p>
+            <div class="project-grid">
+                <div class="project-card"><img src="abidin.png"><p>Project 1</p></div>
+                <div class="project-card">
+                    <video width="100%" controls>
+                        <source src="ict.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="project-card"><img src="coding (2).png"><p>Project 3</p></div>
+                </div>
+                <a class="project-link" href="https://abidin-steel.vercel.app/" target="_blank">
+                    OPEN PROJECT
+                </a>
+            </div>
+            
+
+            <div class="btn-center">
+                <button onclick='openPopup("Abidin Tech International 🤖💻", `• Tujuan Website:
+                       Website ini dibuat sebagai toko online sederhana (e-commerce) untuk menjual produk komputer seperti mouse, headphone, dan speaker.
+
+                                🛒 Memudahkan pengguna melihat dan membeli produk
+                                🔐 Menyediakan sistem login sebelum masuk ke halaman utama
+                                💳 Menampilkan keranjang belanja dan total harga otomatis
+                                📱 Menampilkan tampilan modern dan responsif
+
+                            ────────── FITUR  ──────────
+
+                            • LOGIN PAGE :
+                                Input username & password.
+                                Validasi login menggunakan JavaScript.
+                                Arahkan ke halaman beranda jika benar.
+
+                            • BERANDA (HOME):
+                                Navbar (Beranda, About Us, Product).
+                                Hero section (judul & tombol Buy Now).
+                                Feature card (Quality Product, Trusted Store, Fast Delivery).
+                                Desain modern dengan efek transparan.
+
+                            • HALAMAN PRODUCT (SHOP):
+                                Daftar produk (Mouse, Headphone, Speaker).
+                                Tombol “Buy” untuk menambahkan ke keranjang.
+                                Keranjang belanja otomatis.
+                                Total harga otomatis dihitung.
+                                Tombol “Pay Now” untuk checkout.
+
+                            ────────── TEKNOLOGI  ──────────
+
+                               • HTML → struktur halaman.
+                               • CSS (Bootstrap + custom CSS) → desain tampilan.
+                               • JavaScript → logika (login, cart, total harga).
+                               • Bootstrap 5 → layout responsif dan komponen UI.
+                               • Bootstrap Icons → ikon pada tampilan.
+
+                            ────────── KODE KODE   ──────────
+
+                            • LOGIN (JavaScript) :
+                                Menyimpan username & password.
+                                Mengecek input user.
+                                Jika benar → pindah ke home page.
+                                Jika salah → tampilkan error.
+
+                            • Navbar:
+                                Beranda.
+                                About Us.
+                                product.
+
+                            • Sistem Keranjang (cart):
+                                Menyimpan produk yang dibeli.
+                                Menghitung jumlah barang.
+                                Menghitung total harga otomatis.
+                                Menampilkan detail pembelian.`)'>
+                            OPEN
+                </button>
+            </div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CLOSING -->
+<section id="closing">
+        <div class="container">
+            <div class="papan-putih">
+                <h2 style="font-family: 'Montserrat'; margin-bottom: 20px;">Kesan & Pesan</h2>
+                <p style="font-style: italic; font-size: 1.1rem; color: #7a665c; line-height: 1.6;">
+                <b>Minat 💻</b><br>
+                    Saya lebih tertarik ke bidang coding dan pembuatan website, karena bisa membuat tampilan sendiri dan melihat hasilnya langsung. Selain itu, saya juga lumayan suka bagian game development karena lebih kreatif dan seru.
+                    <br><br>
+
+                <b>Pengalaman Selama Belajar ICT 💡</b><br>
+                    Selama belajar ICT dari Level 7 sampai Level 9, saya belajar banyak hal. Di Level 7 belajar membuat game dengan Construct, Level 8 tentang teknologi mobil, dan Level 9 membuat website menggunakan HTML, CSS, dan JavaScript. Dari semua itu, saya jadi lebih paham dasar-dasar teknologi dan cara kerjanya.
+                    <br><br>
+
+                <b>Kesan dan Pesan 💬</b><br>
+                   Pembelajaran ICT cukup menyenangkan walaupun kadang ada materi yang sulit. Yang paling berkesan adalah saat bisa melihat hasil karya sendiri, terutama di bagian website. Saya berharap ke depannya pembelajaran ICT bermanfaat bagi kita semua.
+                </p>
+                <p style="margin-top: 40px; font-size: 0.9rem; opacity: 0.6;">© Engineering Squad 🕷️🕸️ </p>
+                <div class="btn-center">
+                    <button onclick="goToPenilaian()">
+                        ⭐ FORM PENILAIAN
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- POPUP DESKRIPSI -->
+<div id="popup" class="popup">
+
+<div class="popup-box">
+
+<span class="close" onclick="closePopup()">&times;</span>
+
+<h3 id="popup-title"></h3>
+
+<p id="popup-text"></p>
+
+</div>
+
+</div>
+
+<!-- POPUP GAMBAR -->
+<div id="mediaPopup" class="media-popup">
+
+<span class="close-media" onclick="closeMedia()">&times;</span>
+
+<img id="popupImage">
+
+</div>
+
+<script>
+
+/* MUSIC */
+window.addEventListener("load", () => {
+
+    const bgm = document.getElementById("bgm");
+
+    bgm.volume = 0.3;
+
+    bgm.play().catch(()=>{});
+
+});
+
+/* SOUND BUTTON */
+document.querySelectorAll("button").forEach(btn => {
+
+    btn.addEventListener("click", () => {
+
+        const click = document.getElementById("clickSound");
+
+        click.currentTime = 0;
+
+        click.play();
+
+    });
+
+});
+
+/* POPUP */
+function openPopup(title,text){
+
+    document.getElementById("popup-title").innerText = title;
+
+    document.getElementById("popup-text").innerText = text;
+
+    const popup = document.getElementById("popup");
+
+    popup.style.display = "flex";
+
+    setTimeout(() => {
+
+        popup.classList.add("show");
+
+    },10);
+
+}
+
+function closePopup(){
+
+    const popup = document.getElementById("popup");
+
+    popup.classList.remove("show");
+
+    setTimeout(() => {
+
+        popup.style.display = "none";
+
+    },300);
+
+}
+
+/* KLIK LUAR */
+document.getElementById("popup").addEventListener("click",function(e){
+
+    if(e.target === this){
+
+        closePopup();
+
+    }
+
+});
+
+/* POPUP GAMBAR */
+const mediaPopup = document.getElementById("mediaPopup");
+
+const popupImage = document.getElementById("popupImage");
+
+document.querySelectorAll(".project-card img").forEach(img => {
+
+    img.addEventListener("click",function(){
+
+        mediaPopup.style.display = "flex";
+
+        popupImage.src = this.src;
+
+    });
+
+});
+
+function closeMedia(){
+
+    mediaPopup.style.display = "none";
+
+}
+
+mediaPopup.addEventListener("click",function(e){
+
+    if(e.target === mediaPopup){
+
+        closeMedia();
+
+    }
+
+});
+
+/* HUJAN MOBIL */
+function createCar(){
+
+    const cars = ['🚗','🚕','🚙','🏎️'];
+
+    const car = document.createElement("div");
+
+    car.classList.add("car-rain");
+
+    car.innerText = cars[Math.floor(Math.random()*cars.length)];
+
+    car.style.left = Math.random()*100 + "vw";
+
+    const duration = Math.random()*3 + 2;
+
+    car.style.animationDuration = duration + "s";
+
+    document.body.appendChild(car);
+
+    setTimeout(() => {
+
+        car.remove();
+
+    }, duration*1000);
+
+}
+
+setInterval(createCar,300);
+
+/* MOBIL JALAN */
+function createCarRoad(){
+
+    const cars = ['🚗','🏎️','🚙'];
+
+    const car = document.createElement("div");
+
+    car.classList.add("car-road");
+
+    car.innerText = cars[Math.floor(Math.random()*cars.length)];
+
+    document.body.appendChild(car);
+
+    setTimeout(() => {
+
+        car.remove();
+
+    },8000);
+
+}
+
+setInterval(createCarRoad,4000);
+
+/* BUTTON */
+function goToPenilaian(){
+
+    window.location.href = "reting.html";
+
+}
+
+</script>
+
+</body>
+</html>
